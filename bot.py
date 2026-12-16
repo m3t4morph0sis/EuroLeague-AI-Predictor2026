@@ -143,7 +143,7 @@ async def run():
     async def start(m):
         await m.answer(
             '🇪🇺 🏀 EuroLeague AI Predictor 🥶 🤖\n\n'
-            '/top3 — три главных фаворита\n'
+            '/top3 — три главных прогноза\n'
             '/top15 — пятнадцать лучших прогнозов\n'
             '/predict — прогноз по команде\n'
             '/next — прогноз на ближайший матч\n'
