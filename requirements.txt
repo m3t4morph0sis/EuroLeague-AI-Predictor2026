@@ -1,0 +1,8 @@
+pandas
+numpy
+requests
+scikit-learn
+catboost
+aiogram
+python-dotenv
+gigachat==0.2.4
